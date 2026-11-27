@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=240&section=header&text=Md.%20Mueid%20Shahriar&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=Frontend%20Developer%20%7C%20CSE%20Student&descSize=18&descAlignY=57&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,45:6D28D9,100:A78BFA&height=240&section=header&text=Md.%20Mueid%20Shahriar&fontSize=44&fontColor=ffffff&fontAlignY=35&desc=Frontend%20Developer%20%7C%20CSE%20Student&descSize=18&descAlignY=57&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Building+Responsive+Web+Applications;Creating+Clean+and+Intuitive+Interfaces;Exploring+Software+Engineering;Turning+Ideas+Into+Digital+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=C4B5FD&center=true&vCenter=true&width=700&height=45&lines=Building+Responsive+Web+Applications;Creating+Clean+and+Intuitive+Interfaces;Exploring+Software+Engineering;Turning+Ideas+Into+Digital+Solutions" />
 
 <br/>
 
@@ -19,7 +19,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=MueidShahriar&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=MueidShahriar&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge"/>
 
 </div>
 
@@ -35,11 +35,7 @@ I'm a Computer Science & Engineering student from Bangladesh with a strong inter
 
 I enjoy transforming ideas into functional web applications, creating intuitive user interfaces, and solving practical problems through technology.
 
-</div>
-
 <br/>
-
-<div align="center">
 
 <table align="center" width="90%">
 <tr>
@@ -105,8 +101,6 @@ I enjoy transforming ideas into functional web applications, creating intuitive 
 
 </div>
 
-<div align="center">
-
 <table align="center" width="95%">
 <tr>
 
@@ -114,14 +108,14 @@ I enjoy transforming ideas into functional web applications, creating intuitive 
 
 <div align="center">
 
-### BAUET Blood Donation Community
+<h3>BAUET Blood Donation Community</h3>
 
 <a href="https://github.com/MueidShahriar/BAUET-BDC">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=MueidShahriar&repo=BAUET-BDC&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://blood-donation-community.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/LIVE_DEMO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
@@ -135,7 +129,8 @@ A bilingual, responsive blood donation platform designed to connect voluntary do
 - Donation events and activity tracking
 - Admin dashboard for member and event management
 - Donation analytics and donor leaderboard
-- Optional Gemini-powered AI assistant
+- Optional AI-powered assistant
+- English and Bangla language support
 - Progressive Web App support
 
 **Tech Stack:** HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, Firebase, Node.js, Express, Chart.js
@@ -146,19 +141,19 @@ A bilingual, responsive blood donation platform designed to connect voluntary do
 
 <div align="center">
 
-### Smart Hall Management System
+<h3>Smart Hall Management System</h3>
 
 <a href="https://github.com/MueidShahriar/Smart-Hall-Management-System">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=MueidShahriar&repo=Smart-Hall-Management-System&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://smart-hall-ms.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/LIVE_DEMO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </div>
 
-A browser-based university hall administration system that simplifies daily residential management through separate student and administrator workflows.
+A browser-based university hall administration system that simplifies residential management through separate student and administrator workflows.
 
 **Key Features**
 
@@ -169,8 +164,9 @@ A browser-based university hall administration system that simplifies daily resi
 - Meal management
 - Complaint submission and resolution
 - Notices and document distribution
+- Centralized navigation and notifications
 
-**Tech Stack:** HTML5, CSS3, JavaScript, Firebase Authentication, Realtime Database, Firestore, Bootstrap
+**Tech Stack:** HTML5, CSS3, JavaScript, Firebase Authentication, Realtime Database, Firestore, Bootstrap, Font Awesome
 
 </td>
 
@@ -182,13 +178,13 @@ A browser-based university hall administration system that simplifies daily resi
 
 <div align="center">
 
-### Hall Attendance Tracker
+<h3>Hall Attendance Tracker</h3>
 
 <a href="https://github.com/MueidShahriar/Hall-Attendance-Tracker">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=MueidShahriar&repo=Hall-Attendance-Tracker&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<img src="https://img.shields.io/badge/PROGRESSIVE_WEB_APP-0F766E?style=for-the-badge&logo=pwa"/>
+<img src="https://img.shields.io/badge/PROGRESSIVE_WEB_APP-7C3AED?style=for-the-badge&logo=pwa&logoColor=white"/>
 
 </div>
 
@@ -201,8 +197,9 @@ A real-time Progressive Web Application designed to manage student attendance ac
 - Location-restricted attendance updates
 - Admin dashboard and member management
 - Room search and occupancy filtering
-- User authentication and email verification
+- Authentication and email verification
 - Installable PWA for mobile and desktop
+- Responsive interface with interactive notifications
 
 **Tech Stack:** HTML, CSS, JavaScript, Firebase Authentication, Realtime Database, Service Workers
 
@@ -212,13 +209,13 @@ A real-time Progressive Web Application designed to manage student attendance ac
 
 <div align="center">
 
-### Digital Image Processing Toolkit
+<h3>Digital Image Processing Toolkit</h3>
 
 <a href="https://github.com/MueidShahriar/Digital-Image-Processing-Toolkit">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=MueidShahriar&repo=Digital-Image-Processing-Toolkit&theme=tokyonight&hide_border=true" width="100%"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<img src="https://img.shields.io/badge/PYTHON_PROJECT-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PYTHON_PROJECT-7C3AED?style=for-the-badge&logo=python&logoColor=white"/>
 
 </div>
 
@@ -227,12 +224,14 @@ A Python-based desktop application that provides essential digital image process
 **Key Features**
 
 - Image upload, preview and export
-- Negative and sharpening transformations
+- Negative transformation
+- Image sharpening
 - Edge detection and histogram visualization
 - Kernel-based smoothing filters
-- Log and gamma transformations
+- Log transformation with adjustable C factor
+- Gamma transformation
 - Adjustable image thresholding
-- Image resizing and enhancement
+- Image resizing
 
 **Tech Stack:** Python, OpenCV, NumPy, Pillow, Matplotlib
 
@@ -241,15 +240,13 @@ A Python-based desktop application that provides essential digital image process
 </tr>
 </table>
 
-</div>
-
 ---
 
 <h2 align="center">MORE PROJECTS</h2>
 
 <div align="center">
 
-<table align="center" width="85%">
+<table align="center" width="90%">
 
 <tr>
 <th align="center">Repository</th>
@@ -267,7 +264,7 @@ A Python-based desktop application that provides essential digital image process
 <td align="center">
 <a href="https://github.com/MueidShahriar/Ontek-Horizon">Ontek Horizon</a>
 </td>
-<td>Responsive corporate website showcasing digital innovation, e-commerce, software services and career opportunities.</td>
+<td>Responsive corporate website showcasing digital innovation, e-commerce solutions, software services and career opportunities.</td>
 </tr>
 
 <tr>
@@ -291,12 +288,33 @@ A Python-based desktop application that provides essential digital image process
 <td>Operating Systems coursework and related programming exercises.</td>
 </tr>
 
+<tr>
+<td align="center">
+<a href="https://github.com/MueidShahriar/Java">Java</a>
+</td>
+<td>Java programming exercises and coursework.</td>
+</tr>
+
+<tr>
+<td align="center">
+<a href="https://github.com/MueidShahriar/Assembly-language">Assembly-language</a>
+</td>
+<td>Assembly language programming and low-level computing exercises.</td>
+</tr>
+
+<tr>
+<td align="center">
+<a href="https://github.com/MueidShahriar/Numerical-Analysis-CPP">Numerical-Analysis-CPP</a>
+</td>
+<td>Numerical analysis concepts and mathematical programming in C++.</td>
+</tr>
+
 </table>
 
 <br/>
 
 <a href="https://github.com/MueidShahriar?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -312,13 +330,13 @@ A Python-based desktop application that provides essential digital image process
 
 <td width="50%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MueidShahriar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MueidShahriar&show_icons=true&hide_border=true&rank_icon=github&bg_color=1E1B4B&title_color=C4B5FD&text_color=E9D5FF&icon_color=A78BFA&border_color=6D28D9" width="100%"/>
 
 </td>
 
 <td width="50%" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MueidShahriar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MueidShahriar&layout=compact&langs_count=8&hide_border=true&bg_color=1E1B4B&title_color=C4B5FD&text_color=E9D5FF&border_color=6D28D9" width="100%"/>
 
 </td>
 
@@ -327,7 +345,7 @@ A Python-based desktop application that provides essential digital image process
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=MueidShahriar&theme=tokyonight&hide_border=true" width="75%"/>
+<img src="https://streak-stats.demolab.com?user=MueidShahriar&hide_border=true&background=1E1B4B&ring=A78BFA&fire=C4B5FD&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=8B5CF6&sideNums=FFFFFF&currStreakNum=FFFFFF" width="75%"/>
 
 </div>
 
@@ -361,6 +379,6 @@ A Python-based desktop application that provides essential digital image process
 
 ### Let's connect, collaborate, and build something meaningful.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A78BFA,50:6D28D9,100:1E1B4B&height=140&section=footer" width="100%"/>
 
 </div>
