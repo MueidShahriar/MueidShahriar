@@ -39,7 +39,9 @@ I enjoy transforming ideas into functional web applications, creating intuitive 
 
 <br/>
 
-<table>
+<div align="center">
+
+<table align="center" width="90%">
 <tr>
 <td width="50%" valign="top">
 
@@ -52,6 +54,7 @@ I enjoy transforming ideas into functional web applications, creating intuitive 
 - Software Engineering
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3 align="center">Areas of Interest</h3>
@@ -65,6 +68,8 @@ I enjoy transforming ideas into functional web applications, creating intuitive 
 </td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -96,12 +101,15 @@ I enjoy transforming ideas into functional web applications, creating intuitive 
 
 <div align="center">
 
-<p>Some of the projects I have developed and worked on.</p>
+<p>Selected projects showcasing my work in web development and software engineering.</p>
 
 </div>
 
-<table>
+<div align="center">
+
+<table align="center" width="95%">
 <tr>
+
 <td width="50%" valign="top">
 
 <div align="center">
@@ -118,16 +126,19 @@ I enjoy transforming ideas into functional web applications, creating intuitive 
 
 </div>
 
-A community-based blood donation platform connecting donors with people in need.
+A bilingual, responsive blood donation platform designed to connect voluntary donors with people in need across the BAUET community.
 
 **Key Features**
-- Donor registration and discovery
-- Real-time donor management
-- Admin dashboard and analytics
-- AI-assisted support
-- English and Bangla interface
 
-**Technologies:** JavaScript, Firebase, Node.js, Express, Chart.js
+- Donor registration and profile management
+- Blood group and location-based donor search
+- Donation events and activity tracking
+- Admin dashboard for member and event management
+- Donation analytics and donor leaderboard
+- Optional Gemini-powered AI assistant
+- Progressive Web App support
+
+**Tech Stack:** HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, Firebase, Node.js, Express, Chart.js
 
 </td>
 
@@ -147,21 +158,26 @@ A community-based blood donation platform connecting donors with people in need.
 
 </div>
 
-A web-based platform designed to simplify university hall administration.
+A browser-based university hall administration system that simplifies daily residential management through separate student and administrator workflows.
 
 **Key Features**
-- Student and admin dashboards
-- Attendance management
-- Room allocation
-- Meal management
-- Complaint and notice management
 
-**Technologies:** HTML, CSS, JavaScript, Firebase, Bootstrap
+- Student and admin dashboards
+- Location-validated attendance tracking
+- Room allocation and seat management
+- Guest room booking requests
+- Meal management
+- Complaint submission and resolution
+- Notices and document distribution
+
+**Tech Stack:** HTML5, CSS3, JavaScript, Firebase Authentication, Realtime Database, Firestore, Bootstrap
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%" valign="top">
 
 <div align="center">
@@ -172,20 +188,23 @@ A web-based platform designed to simplify university hall administration.
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=MueidShahriar&repo=Hall-Attendance-Tracker&theme=tokyonight&hide_border=true" width="100%"/>
 </a>
 
-<img src="https://img.shields.io/badge/PROGRESSIVE_WEB_APP-0F766E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROGRESSIVE_WEB_APP-0F766E?style=for-the-badge&logo=pwa"/>
 
 </div>
 
-A real-time Progressive Web Application for university hall attendance management.
+A real-time Progressive Web Application designed to manage student attendance across university hall floors and rooms.
 
 **Key Features**
-- Real-time attendance tracking
-- Role-based administration
-- Location verification
-- Responsive interface
-- PWA functionality
 
-**Technologies:** JavaScript, Firebase, HTML, CSS
+- Live attendance updates using Firebase
+- Room and floor-based attendance tracking
+- Location-restricted attendance updates
+- Admin dashboard and member management
+- Room search and occupancy filtering
+- User authentication and email verification
+- Installable PWA for mobile and desktop
+
+**Tech Stack:** HTML, CSS, JavaScript, Firebase Authentication, Realtime Database, Service Workers
 
 </td>
 
@@ -203,20 +222,26 @@ A real-time Progressive Web Application for university hall attendance managemen
 
 </div>
 
-A desktop application for fundamental digital image processing operations.
+A Python-based desktop application that provides essential digital image processing operations through an interactive graphical interface.
 
 **Key Features**
-- Image enhancement
-- Edge detection
-- Histogram visualization
-- Gamma transformation
-- Image resizing and filtering
 
-**Technologies:** Python, OpenCV, NumPy, Pillow
+- Image upload, preview and export
+- Negative and sharpening transformations
+- Edge detection and histogram visualization
+- Kernel-based smoothing filters
+- Log and gamma transformations
+- Adjustable image thresholding
+- Image resizing and enhancement
+
+**Tech Stack:** Python, OpenCV, NumPy, Pillow, Matplotlib
 
 </td>
+
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -224,13 +249,49 @@ A desktop application for fundamental digital image processing operations.
 
 <div align="center">
 
-| Repository | Description |
-|:---|:---|
-| [MyPortfolio](https://github.com/MueidShahriar/MyPortfolio) | Personal portfolio website |
-| [Ontek Horizon](https://github.com/MueidShahriar/Ontek-Horizon) | Business and corporate website |
-| [DSA-I-II](https://github.com/MueidShahriar/DSA-I-II) | Data Structures and Algorithms |
-| [OOP-CPP](https://github.com/MueidShahriar/OOP-CPP) | Object-Oriented Programming |
-| [Operating-System-CPP](https://github.com/MueidShahriar/Operating-System-CPP) | Operating Systems coursework |
+<table align="center" width="85%">
+
+<tr>
+<th align="center">Repository</th>
+<th align="center">Description</th>
+</tr>
+
+<tr>
+<td align="center">
+<a href="https://github.com/MueidShahriar/MyPortfolio">MyPortfolio</a>
+</td>
+<td>Personal portfolio built with React, Vite and Tailwind CSS, featuring projects, skills, certificates and visitor analytics.</td>
+</tr>
+
+<tr>
+<td align="center">
+<a href="https://github.com/MueidShahriar/Ontek-Horizon">Ontek Horizon</a>
+</td>
+<td>Responsive corporate website showcasing digital innovation, e-commerce, software services and career opportunities.</td>
+</tr>
+
+<tr>
+<td align="center">
+<a href="https://github.com/MueidShahriar/DSA-I-II">DSA-I-II</a>
+</td>
+<td>Data Structures and Algorithms coursework and programming exercises.</td>
+</tr>
+
+<tr>
+<td align="center">
+<a href="https://github.com/MueidShahriar/OOP-CPP">OOP-CPP</a>
+</td>
+<td>Object-Oriented Programming concepts and C++ coursework.</td>
+</tr>
+
+<tr>
+<td align="center">
+<a href="https://github.com/MueidShahriar/Operating-System-CPP">Operating-System-CPP</a>
+</td>
+<td>Operating Systems coursework and related programming exercises.</td>
+</tr>
+
+</table>
 
 <br/>
 
@@ -246,14 +307,21 @@ A desktop application for fundamental digital image processing operations.
 
 <div align="center">
 
-<table>
+<table align="center" width="95%">
 <tr>
-<td width="50%">
+
+<td width="50%" align="center">
+
 <img src="https://github-readme-stats.vercel.app/api?username=MueidShahriar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="100%"/>
+
 </td>
-<td width="50%">
+
+<td width="50%" align="center">
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MueidShahriar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="100%"/>
+
 </td>
+
 </tr>
 </table>
 
@@ -265,22 +333,20 @@ A desktop application for fundamental digital image processing operations.
 
 ---
 
-<h2 align="center">CONTRIBUTION ACTIVITY</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MueidShahriar&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
-
 <h2 align="center">CONNECT WITH ME</h2>
 
 <div align="center">
 
+<a href="https://github.com/MueidShahriar">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 <a href="https://www.linkedin.com/in/mueid16">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:mdmueidshahriar16@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.codechef.com/users/mueid_16">
